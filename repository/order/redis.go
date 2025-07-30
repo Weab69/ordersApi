@@ -112,7 +112,7 @@ func (r *RedisRepo) Update(ctx context.Context, order model.Order) error {
 }
 
 type FindAllPage struct {
-	Size   uint
+	Size   uint64
 	Offset uint64
 }
 
